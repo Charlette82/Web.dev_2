@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background: #0b0f2f;
+    color: #fff;
+}
+
+header, nav, main, footer {
+    padding: 1rem;
+}
+
+nav a {
+    color: #ffd700;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+nav a {
+    color: #ffd700;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+section {
+    text-align: center;
+    padding: 2rem;
+}
+img {
+    max-width: 50%;
+    height: 50%;
+}
+
+/* Planet cards */
+.planet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+
+.card{
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+} 
+
+
+.card a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+button {
+    padding: 10px;
+    background: #ffd700;
+    border: none;
+    cursor: pointer;
+}
+
+button:focus {
+    outline: 3px solid white;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+}
